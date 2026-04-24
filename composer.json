@@ -1,0 +1,8 @@
+{
+  "name": "RSport/rsport",
+  "autoload": {
+    "psr-4": {
+      "Sport\\": "src/"
+    }
+  }
+}
